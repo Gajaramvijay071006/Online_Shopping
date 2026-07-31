@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - ShopZone</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="cart">
+
+    <nav class="navbar">
+        <a href="index.html" class="navbar-brand">🛒 Shop<span>Zone</span></a>
+        <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="cart.html" class="active">Cart <span class="cart-badge">0</span></a></li>
+            <li><a href="orders.html">Orders</a></li>
+            <li><a href="admin.html" class="admin-link" style="display:none;">Admin</a></li>
+            <li class="user-info"><a href="login.html">Login</a> | <a href="register.html">Register</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1 class="page-title">Shopping Cart</h1>
+        <p class="page-subtitle">Review your items before checkout</p>
+
+        <div id="alert-container"></div>
+        <div id="cart-content"></div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Online Shopping Management System. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
